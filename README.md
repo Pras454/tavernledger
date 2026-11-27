@@ -8,7 +8,7 @@ A quest creator opens a task with a point reward. Another builder claims the que
 
 - Testnet: Onyx (`onyx-1`)
 - Realm: `gno.land/r/g14rtgrrgujpwk3rpnnusy84h5yehs6539n0q9jh/tavernledger`
-- Deployment link: TODO after deployment
+- Deployment link: https://latest.testnets.gno.land/r/g14rtgrrgujpwk3rpnnusy84h5yehs6539n0q9jh/tavernledger
 
 ## What it does
 
